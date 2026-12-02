@@ -3,8 +3,6 @@ name: Build and Push multi-arch image
 on:
   push:
     branches: [ "main" ]
-  schedule:
-    - cron: '0 3 * * 1'
   workflow_dispatch:
 
 env:
